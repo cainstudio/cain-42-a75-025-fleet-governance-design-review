@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-025",
+ "product": "Fleet Governance Design Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "PROPOSED",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-025, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "9f19ba4cf2e05b5543c2e62c836b29ab4b3d3fc564cd4168c6d842b9afaf24a8",
+   "bytes": 10101
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "35783e62246b6484a342ca0b842ff62cf74f277ac49722542688b5319bed0fb4",
+   "bytes": 743
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "6a362ac4a5b05619bce03369a246ea8dfbe135fb739345e105c62a488cc4ef74",
+   "bytes": 2064
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "6ddc47477efeb48ffdb68d1506f69084b9b1fccec65976560e0446ebb615f54c",
+   "bytes": 547
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "02d6b79d4e16cd23d89c929ef8fd444e89e68e2d3a4dc5a4ecc179373e58b436",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "0bd35307066c08b710c962dc457c1ca16aafa1c67a8ff8d3c924c01c040a4f3e",
+   "bytes": 1061
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "af3f0b32599120c6cd6c50a41d9bb0a379326a0198991ad5f4b1379e62476e2a",
+   "bytes": 6127
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "6f1b8eb194d2b32cd0f121c828b0d7100ee51146f15c73424c22babe797191ba",
+   "bytes": 10013
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}

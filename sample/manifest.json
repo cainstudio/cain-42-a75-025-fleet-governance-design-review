@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 10101,
+      "sha256": "9f19ba4cf2e05b5543c2e62c836b29ab4b3d3fc564cd4168c6d842b9afaf24a8"
+    },
+    "report.md": {
+      "bytes": 2064,
+      "sha256": "6a362ac4a5b05619bce03369a246ea8dfbe135fb739345e105c62a488cc4ef74"
+    }
+  },
+  "created_at": "2026-11-13T03:32:38Z",
+  "engine": "fleet_design",
+  "engine_module": "cain_a75_engines/fleetdesign/engine.py",
+  "name": "Fleet Governance Design Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-025",
+  "status": "DELIVERABLE"
+}
